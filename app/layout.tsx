@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
-import SponsorBanner from "@/components/sponsor-banner";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sapiens.website"),
@@ -44,7 +43,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <SponsorBanner />
         {children}
         <Analytics />
       </body>
