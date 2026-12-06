@@ -4,7 +4,7 @@ import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sapiens.website"),
+  metadataBase: new URL("https://sapiens-website.vercel.app"),
   title: "sapiens",
   description:
     "A curated collection of unique individuals across the internet, giving everyone a chance to be seen, appreciated, and connected.",
